@@ -1,0 +1,9 @@
+{
+  "applicationId": "com.wordfun.tv",
+  "versionCode": 42,
+  "versionName": "0.3.42-github",
+  "apk": "WordFunTV-0.3.42-github.apk",
+  "sha256": "82ecadeed281efe18a51a5e386bc93645c8b5f37ba9adac69561f83270f29a62",
+  "apkUrl": "https://github.com/adien92/wordfun-releases/releases/download/tvhub-v0.3.42-github/WordFunTV-0.3.42-github.apk",
+  "size": 3205449
+}
